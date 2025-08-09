@@ -1,0 +1,13 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light dark; }
+body { @apply bg-neutral-50 dark:bg-neutral-950 text-neutral-900 dark:text-neutral-50; }
+.section { @apply rounded-2xl border border-neutral-200/60 dark:border-neutral-800/60 bg-white/70 dark:bg-neutral-900/70 backdrop-blur p-6 shadow-sm; }
+.container { @apply max-w-6xl mx-auto px-4; }
+.h1 { @apply text-2xl font-semibold; }
+.pos { @apply text-green-600; }
+.neg { @apply text-red-600; }
+.pl { @apply text-sm; }
